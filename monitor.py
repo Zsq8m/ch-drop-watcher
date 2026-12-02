@@ -111,6 +111,25 @@ def try_shopify(base):
     return out
 
 
+# カテゴリページっぽいURL（例: /hat, /boxers-leggings）
+CATEGORY = re.compile(r"^/[a-z0-9-]+/?$", re.I)
+
+
+def discover_categories(home):
+    """トップページのメニューから、カテゴリページのURLを全部集める"""
+    soup = BeautifulSoup(fetch(home).text, "html.parser")
+    host = urlparse(home).netloc
+    cats = set()
+    for a in soup.find_all("a", href=True):
+        full = urljoin(home, a["href"]).split("#")[0].split("?")[0]
+        parsed = urlparse(full)
+        if parsed.netloc != host or IGNORE.search(full):
+            continue
+        if parsed.path != "/" and CATEGORY.match(parsed.path):
+            cats.add(f"{parsed.scheme}://{host}{parsed.path.rstrip('/')}")
+    return cats
+
+
 def page_snapshot(url):
     """ページ内の商品リンク一覧と本文ハッシュを返す"""
     html = fetch(url).text
@@ -171,7 +190,23 @@ def main():
             state[key] = shop
             continue
 
-        for url in site["urls"]:
+        urls = list(site["urls"])
+        if site.get("discover"):
+            # メニューに新しいカテゴリ（帽子など）が増えたら通知して、自動で見張りに追加
+            cat_key = f"categories::{name}"
+            try:
+                cats = discover_categories(urls[0])
+            except Exception as e:
+                print(f"{name}: カテゴリ一覧の取得に失敗: {e}")
+                cats = set()
+            if cats:
+                if cat_key in state:
+                    for c in sorted(cats - set(state[cat_key])):
+                        notify(f"🆕 {name} 新しいカテゴリ", c.rsplit("/", 1)[-1], c)
+                state[cat_key] = sorted(cats)
+            urls += [c for c in sorted(cats) if c not in urls]
+
+        for url in urls:
             try:
                 links, digest = page_snapshot(url)
             except Exception as e:
