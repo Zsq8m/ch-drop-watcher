@@ -33,7 +33,7 @@ HEADERS = {
 # 商品ページっぽいURLのパターン（Shopify / Salesforce Commerce Cloud など）
 PRODUCT_HINTS = re.compile(r"/(products?|item|items|p)/|\.html($|\?)|pid=", re.I)
 # 監視したくないリンク（ログイン・規約など）
-IGNORE = re.compile(r"login|account|cart|privacy|terms|policy|contact|location|magazine|instagram", re.I)
+IGNORE = re.compile(r"login|account|cart|privacy|terms|policy|contact|location|magazine|instagram|disclosure|general\.html", re.I)
 
 
 def notify(title, message, url=None, priority=1):
@@ -205,6 +205,20 @@ def main():
                         notify(f"🆕 {name} 新しいカテゴリ", c.rsplit("/", 1)[-1], c)
                 state[cat_key] = sorted(cats)
             urls += [c for c in sorted(cats) if c not in urls]
+
+        # 今は空っぽでトップに戻されるジャンル（サングラスなど）が公開されたら通知
+        for d in site.get("dormant", []):
+            try:
+                r = requests.get(d, headers=HEADERS, timeout=25)
+            except requests.RequestException:
+                continue
+            if r.status_code != 200:
+                continue
+            final = urlparse(r.url).path or "/"
+            key = f"redirect::{d}"
+            if state.get(key) == "/" and final != "/":
+                notify(f"🆕 {name} 新しいジャンルが公開", d.rsplit("/", 1)[-1], r.url)
+            state[key] = final
 
         for url in urls:
             try:
