@@ -11,7 +11,21 @@
       "https://www.chromehearts.com/intimates",
       "https://www.chromehearts.com/hat"
     ],
-    "discover": true
+    "discover": true,
+    "dormant": [
+      "https://www.chromehearts.com/eyewear",
+      "https://www.chromehearts.com/sunglasses",
+      "https://www.chromehearts.com/pendants",
+      "https://www.chromehearts.com/hoodie",
+      "https://www.chromehearts.com/hoodies",
+      "https://www.chromehearts.com/shirts",
+      "https://www.chromehearts.com/pants",
+      "https://www.chromehearts.com/denim",
+      "https://www.chromehearts.com/bags",
+      "https://www.chromehearts.com/home",
+      "https://www.chromehearts.com/kids",
+      "https://www.chromehearts.com/shop"
+    ]
   },
   {
     "name": "ANTI PROMO (Matty Boy)",
