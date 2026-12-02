@@ -1,4 +1,12 @@
 {
+ "categories::Chrome Hearts": [
+  "https://www.chromehearts.com/baccarat",
+  "https://www.chromehearts.com/boxers-leggings",
+  "https://www.chromehearts.com/hat",
+  "https://www.chromehearts.com/intimates",
+  "https://www.chromehearts.com/scents",
+  "https://www.chromehearts.com/socks"
+ ],
  "https://www.chromehearts.com/": {
   "hash": "cce392afad3e13fe7d402703923312ad326b5bed8353c52abfa7ac28e312f6de",
   "links": {
@@ -38,6 +46,13 @@
    "https://www.chromehearts.com/boxers-leggings/leggings/165064XXXXXX140.html?dwvar_165064XXXXXX140_color=BLK&quantity=1&dwvar_165064XXXXXX140_size=XSM": "",
    "https://www.chromehearts.com/boxers-leggings/long-johns/164943XXXXXX140.html": "$275",
    "https://www.chromehearts.com/boxers-leggings/long-johns/164943XXXXXX140.html?dwvar_164943XXXXXX140_color=BLK&quantity=1&dwvar_164943XXXXXX140_size=SML": "",
+   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
+   "https://www.chromehearts.com/general.html": "General"
+  }
+ },
+ "https://www.chromehearts.com/hat": {
+  "hash": "95e44b82b4578c71ed907fd0b986d2f332d029ddbc88bab991e1b555824b38f8",
+  "links": {
    "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
    "https://www.chromehearts.com/general.html": "General"
   }
