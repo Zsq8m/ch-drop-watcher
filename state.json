@@ -44,7 +44,7 @@
   }
  },
  "https://www.chromehearts.com/hat": {
-  "hash": "95e44b82b4578c71ed907fd0b986d2f332d029ddbc88bab991e1b555824b38f8",
+  "hash": "815771a9c8e09aee6f453cdf9b71272034d95014abe7673776fe9f9379ca9d56",
   "links": {}
  },
  "https://www.chromehearts.com/hoodie": {
@@ -66,7 +66,7 @@
   }
  },
  "https://www.chromehearts.com/scents": {
-  "hash": "cc45479a63d585710bd3834cefca29288db03037e904b690dd1f215d2239212e",
+  "hash": "8041a24c7702743fa38f062b72fefb2078ba5b5198d4ab47b934131c94b6ac9c",
   "links": {
    "https://www.chromehearts.com/scents/22-eau-de-parfum/162006CRYXXX271.html": "$500",
    "https://www.chromehearts.com/scents/22-roll-on-perfume/162008CRYXXX271.html": "$220",
@@ -77,7 +77,7 @@
    "https://www.chromehearts.com/scents/33-eau-de-parfum/162006CRYXXX272.html": "$500",
    "https://www.chromehearts.com/scents/33-roll-on-perfume/162008CRYXXX272.html": "$220",
    "https://www.chromehearts.com/scents/33-scented-candle-100g/172571CRYXXX274.html": "$180",
-   "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html": "$500",
+   "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html": "Sold Out",
    "https://www.chromehearts.com/scents/33-scented-candle-refill-200g/175740XXXXXX274.html": "$150",
    "https://www.chromehearts.com/scents/33-soap-on-a-rope/179527XXXXXX274.html": "$90"
   }
