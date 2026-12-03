@@ -9,10 +9,7 @@
  ],
  "https://www.chromehearts.com/": {
   "hash": "cce392afad3e13fe7d402703923312ad326b5bed8353c52abfa7ac28e312f6de",
-  "links": {
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General"
-  }
+  "links": {}
  },
  "https://www.chromehearts.com/baccarat": {
   "hash": "db7f33a2aa3f3709985384735950c54ca89800bbd01752bb2f82e3606621318d",
@@ -26,9 +23,7 @@
    "https://www.chromehearts.com/baccarat/triple-old-fashion/207468CRYXXX055.html": "$3,850",
    "https://www.chromehearts.com/baccarat/tumbler/174132CRYXXX015.html": "$2,625",
    "https://www.chromehearts.com/baccarat/water/177732CRYXXX042.html": "$2,200",
-   "https://www.chromehearts.com/baccarat/wine/177733CRYXXX042.html": "$2,200",
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General"
+   "https://www.chromehearts.com/baccarat/wine/177733CRYXXX042.html": "$2,200"
   }
  },
  "https://www.chromehearts.com/boxers-leggings": {
@@ -45,30 +40,20 @@
    "https://www.chromehearts.com/boxers-leggings/leggings/165064XXXXXX140.html": "$275",
    "https://www.chromehearts.com/boxers-leggings/leggings/165064XXXXXX140.html?dwvar_165064XXXXXX140_color=BLK&quantity=1&dwvar_165064XXXXXX140_size=XSM": "",
    "https://www.chromehearts.com/boxers-leggings/long-johns/164943XXXXXX140.html": "$275",
-   "https://www.chromehearts.com/boxers-leggings/long-johns/164943XXXXXX140.html?dwvar_164943XXXXXX140_color=BLK&quantity=1&dwvar_164943XXXXXX140_size=SML": "",
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General"
+   "https://www.chromehearts.com/boxers-leggings/long-johns/164943XXXXXX140.html?dwvar_164943XXXXXX140_color=BLK&quantity=1&dwvar_164943XXXXXX140_size=SML": ""
   }
  },
  "https://www.chromehearts.com/hat": {
   "hash": "95e44b82b4578c71ed907fd0b986d2f332d029ddbc88bab991e1b555824b38f8",
-  "links": {
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General"
-  }
+  "links": {}
  },
  "https://www.chromehearts.com/hoodie": {
   "hash": "cce392afad3e13fe7d402703923312ad326b5bed8353c52abfa7ac28e312f6de",
-  "links": {
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General"
-  }
+  "links": {}
  },
  "https://www.chromehearts.com/intimates": {
   "hash": "f83c3c6c8ee000315e27076e4a737b9d4d24a3eb67d6fcc5e3fcb183c45af035",
   "links": {
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General",
    "https://www.chromehearts.com/intimates/ch-plus-tights/092826AI6XXXXXX.html": "$255",
    "https://www.chromehearts.com/intimates/ch-plus-tights/092826AI6XXXXXX.html?dwvar_092826AI6XXXXXX_size=SZ2": "",
    "https://www.chromehearts.com/intimates/lace-high-waisted-brief/201583AFWXXX033.html": "$385",
@@ -83,8 +68,6 @@
  "https://www.chromehearts.com/scents": {
   "hash": "cc45479a63d585710bd3834cefca29288db03037e904b690dd1f215d2239212e",
   "links": {
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General",
    "https://www.chromehearts.com/scents/22-eau-de-parfum/162006CRYXXX271.html": "$500",
    "https://www.chromehearts.com/scents/22-roll-on-perfume/162008CRYXXX271.html": "$220",
    "https://www.chromehearts.com/scents/22-scented-candle-100g/172571CRYXXX273.html": "$180",
@@ -102,8 +85,6 @@
  "https://www.chromehearts.com/socks": {
   "hash": "1993955650789b23b64878d2b1c9b609c89297f206e79045e1587a9c79af0861",
   "links": {
-   "https://www.chromehearts.com/disclosure.html": "CA Supply Chain Act",
-   "https://www.chromehearts.com/general.html": "General",
    "https://www.chromehearts.com/socks/ch-logo-socks/176354XXXXXX349.html": "$255",
    "https://www.chromehearts.com/socks/ch-logo-socks/176354XXXXXX349.html?dwvar_176354XXXXXX349_color=BLK&quantity=1&dwvar_176354XXXXXX349_size=SML": "",
    "https://www.chromehearts.com/socks/executive-socks/191716ADLXXX406.html": "$255",
@@ -121,6 +102,18 @@
  "locked::ANTI PROMO (Matty Boy)": false,
  "locked::Chrome Hearts": false,
  "locked::Jarod John Leonard": true,
+ "redirect::https://www.chromehearts.com/bags": "/",
+ "redirect::https://www.chromehearts.com/denim": "/",
+ "redirect::https://www.chromehearts.com/eyewear": "/",
+ "redirect::https://www.chromehearts.com/home": "/",
+ "redirect::https://www.chromehearts.com/hoodie": "/",
+ "redirect::https://www.chromehearts.com/hoodies": "/",
+ "redirect::https://www.chromehearts.com/kids": "/",
+ "redirect::https://www.chromehearts.com/pants": "/",
+ "redirect::https://www.chromehearts.com/pendants": "/",
+ "redirect::https://www.chromehearts.com/shirts": "/",
+ "redirect::https://www.chromehearts.com/shop": "/",
+ "redirect::https://www.chromehearts.com/sunglasses": "/",
  "shopify::ANTI PROMO (Matty Boy)": {
   "15556412735742": {
    "available": true,
