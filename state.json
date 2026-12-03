@@ -2,17 +2,16 @@
  "categories::Chrome Hearts": [
   "https://www.chromehearts.com/baccarat",
   "https://www.chromehearts.com/boxers-leggings",
-  "https://www.chromehearts.com/hat",
   "https://www.chromehearts.com/intimates",
   "https://www.chromehearts.com/scents",
   "https://www.chromehearts.com/socks"
  ],
  "https://www.chromehearts.com/": {
-  "hash": "cce392afad3e13fe7d402703923312ad326b5bed8353c52abfa7ac28e312f6de",
+  "hash": "529ea2332805bcde46562deb8c615859775c6353b3de37cde8e65233e9d42d8d",
   "links": {}
  },
  "https://www.chromehearts.com/baccarat": {
-  "hash": "db7f33a2aa3f3709985384735950c54ca89800bbd01752bb2f82e3606621318d",
+  "hash": "3575ba6fa80b5b2bbe17ca22f9a94b0b320defb30582033a30f9c6c382f2b942",
   "links": {
    "https://www.chromehearts.com/baccarat/ashtray/177730CRYXXX013.html": "$3,150",
    "https://www.chromehearts.com/baccarat/champagne-flute/177731CRYXXX042.html": "OUT OF STOCK",
@@ -27,7 +26,7 @@
   }
  },
  "https://www.chromehearts.com/boxers-leggings": {
-  "hash": "09f2c74e6bf31d34276fbd34855530dbe3c243baf21d7ccf50e1b9999b8414c8",
+  "hash": "c4d0d8633c1532f971943c8b0e31a84b0e9159d8376833234c3a697fc9e6150f",
   "links": {
    "https://www.chromehearts.com/boxers-leggings/boxer-brief---classic-rib/209670XXXXXXXXX.html": "$130",
    "https://www.chromehearts.com/boxers-leggings/boxer-brief---classic-rib/209670XXXXXXXXX.html?dwvar_209670XXXXXXXXX_color=00E&quantity=1&dwvar_209670XXXXXXXXX_size=SML": "",
@@ -44,15 +43,15 @@
   }
  },
  "https://www.chromehearts.com/hat": {
-  "hash": "815771a9c8e09aee6f453cdf9b71272034d95014abe7673776fe9f9379ca9d56",
+  "hash": "529ea2332805bcde46562deb8c615859775c6353b3de37cde8e65233e9d42d8d",
   "links": {}
  },
  "https://www.chromehearts.com/hoodie": {
-  "hash": "cce392afad3e13fe7d402703923312ad326b5bed8353c52abfa7ac28e312f6de",
+  "hash": "529ea2332805bcde46562deb8c615859775c6353b3de37cde8e65233e9d42d8d",
   "links": {}
  },
  "https://www.chromehearts.com/intimates": {
-  "hash": "f83c3c6c8ee000315e27076e4a737b9d4d24a3eb67d6fcc5e3fcb183c45af035",
+  "hash": "d5d245f60193ea8ad989f056d2a9e4efd09d5d095cbed1ba83196095e686b937",
   "links": {
    "https://www.chromehearts.com/intimates/ch-plus-tights/092826AI6XXXXXX.html": "$255",
    "https://www.chromehearts.com/intimates/ch-plus-tights/092826AI6XXXXXX.html?dwvar_092826AI6XXXXXX_size=SZ2": "",
@@ -66,7 +65,7 @@
   }
  },
  "https://www.chromehearts.com/scents": {
-  "hash": "8041a24c7702743fa38f062b72fefb2078ba5b5198d4ab47b934131c94b6ac9c",
+  "hash": "aa4d134c7c1ba66b52d64e84cfed3d98f3244f1f59e676d41f2a64e2c4719a43",
   "links": {
    "https://www.chromehearts.com/scents/22-eau-de-parfum/162006CRYXXX271.html": "$500",
    "https://www.chromehearts.com/scents/22-roll-on-perfume/162008CRYXXX271.html": "$220",
@@ -83,7 +82,7 @@
   }
  },
  "https://www.chromehearts.com/socks": {
-  "hash": "1993955650789b23b64878d2b1c9b609c89297f206e79045e1587a9c79af0861",
+  "hash": "534daa8ee4828021145bf9c582246be4e7694f2d2b628accb7194aebf64c76f2",
   "links": {
    "https://www.chromehearts.com/socks/ch-logo-socks/176354XXXXXX349.html": "$255",
    "https://www.chromehearts.com/socks/ch-logo-socks/176354XXXXXX349.html?dwvar_176354XXXXXX349_color=BLK&quantity=1&dwvar_176354XXXXXX349_size=SML": "",
