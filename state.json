@@ -83,7 +83,7 @@
   }
  },
  "https://www.chromehearts.com/silichrome": {
-  "hash": "136fdd4aa6917ed1df5978ff495be19b67ea0e94ac7e41ace0d3afb46002943b",
+  "hash": "854d09ae775d526780ddb2656b25cc0c7ab7520e561e4dbeea891733fd6e6392",
   "links": {}
  },
  "https://www.chromehearts.com/socks": {
@@ -123,11 +123,6 @@
    "available": true,
    "title": "IHML T-SHIRT",
    "url": "https://antipromo.com/products/ihml-t-shirt"
-  },
-  "15556412735742": {
-   "available": true,
-   "title": "SPEC SOCKS",
-   "url": "https://antipromo.com/products/spec-socks"
   }
  }
 }
