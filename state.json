@@ -120,7 +120,7 @@
  "redirect::https://www.chromehearts.com/sunglasses": "/",
  "shopify::ANTI PROMO (Matty Boy)": {
   "15609947554046": {
-   "available": true,
+   "available": false,
    "title": "BEANIE",
    "url": "https://antipromo.com/products/beanie-1"
   }
