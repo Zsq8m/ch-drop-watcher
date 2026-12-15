@@ -118,10 +118,10 @@
  "redirect::https://www.chromehearts.com/shop": "/",
  "redirect::https://www.chromehearts.com/sunglasses": "/",
  "shopify::ANTI PROMO (Matty Boy)": {
-  "15609947554046": {
-   "available": false,
-   "title": "BEANIE",
-   "url": "https://antipromo.com/products/beanie-1"
+  "15556412735742": {
+   "available": true,
+   "title": "SPEC SOCKS",
+   "url": "https://antipromo.com/products/spec-socks"
   }
  }
 }
