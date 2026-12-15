@@ -119,6 +119,11 @@
  "redirect::https://www.chromehearts.com/shop": "/",
  "redirect::https://www.chromehearts.com/sunglasses": "/",
  "shopify::ANTI PROMO (Matty Boy)": {
+  "15464809136382": {
+   "available": true,
+   "title": "IHML T-SHIRT",
+   "url": "https://antipromo.com/products/ihml-t-shirt"
+  },
   "15556412735742": {
    "available": true,
    "title": "SPEC SOCKS",
