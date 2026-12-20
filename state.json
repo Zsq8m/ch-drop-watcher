@@ -102,7 +102,7 @@
  },
  "locked::ANTI PROMO (Matty Boy)": false,
  "locked::Chrome Hearts": false,
- "locked::Jarod John Leonard": true,
+ "locked::Jarod John Leonard": false,
  "redirect::https://www.chromehearts.com/bags": "/",
  "redirect::https://www.chromehearts.com/denim": "/",
  "redirect::https://www.chromehearts.com/eyewear": "/",
@@ -120,6 +120,243 @@
    "available": true,
    "title": "SPEC SOCKS",
    "url": "https://antipromo.com/products/spec-socks"
+  }
+ },
+ "shopify::Jarod John Leonard": {
+  "8105314943111": {
+   "available": true,
+   "title": "JJL Western Boots in Black Leather with Black Embroidery",
+   "url": "https://jarodjohnleonard.com/products/boots"
+  },
+  "8276951662727": {
+   "available": true,
+   "title": "Music Note Motif Belt in Black Leather",
+   "url": "https://jarodjohnleonard.com/products/music-note-motif-belt"
+  },
+  "8276953137287": {
+   "available": true,
+   "title": "Bruce Denim in Faded Black Wash",
+   "url": "https://jarodjohnleonard.com/products/bruce-denim"
+  },
+  "8276953202823": {
+   "available": true,
+   "title": "Skull Leopard Print Scarf in Pure Silk",
+   "url": "https://jarodjohnleonard.com/products/skull-leopard-print-scarf"
+  },
+  "8674039529607": {
+   "available": true,
+   "title": "Waxed Bruce Denim in Icey Blue",
+   "url": "https://jarodjohnleonard.com/products/waxed-bruce-denim-in-light-blue"
+  },
+  "8674048344199": {
+   "available": true,
+   "title": "Waxed Bruce Denim in Faded Black Wash",
+   "url": "https://jarodjohnleonard.com/products/waxed-bruce-denim-in-faded-black-wash"
+  },
+  "8674062139527": {
+   "available": true,
+   "title": "Black Suede Trucker Jacket",
+   "url": "https://jarodjohnleonard.com/products/black-suede-trucker-jacket"
+  },
+  "8674095759495": {
+   "available": true,
+   "title": "Music Note Motif Belt in Tan Suede",
+   "url": "https://jarodjohnleonard.com/products/music-note-motif-belt-in-tan-suede"
+  },
+  "8674098806919": {
+   "available": true,
+   "title": "Cocoa Shirt in Silk Charmeuse",
+   "url": "https://jarodjohnleonard.com/products/cocoa-shirt-in-silk-charmeuse"
+  },
+  "8674111357063": {
+   "available": true,
+   "title": "Demiurge Polo in Cashmere and Silk",
+   "url": "https://jarodjohnleonard.com/products/demiurge-cashmere-silk-polo"
+  },
+  "8674113093767": {
+   "available": true,
+   "title": "Dylan Sunglasses",
+   "url": "https://jarodjohnleonard.com/products/dylan-sunglasses"
+  },
+  "9165198524551": {
+   "available": true,
+   "title": "Gift Card",
+   "url": "https://jarodjohnleonard.com/products/gift-card"
+  },
+  "9165848608903": {
+   "available": true,
+   "title": "Natural Skull Leopard Print Scarf in Pure Silk",
+   "url": "https://jarodjohnleonard.com/products/natural-skull-leopard-print-scarf-in-pure-silk-copy"
+  },
+  "9166075461767": {
+   "available": true,
+   "title": "Zane Flannel in Brown Shadow Plaid",
+   "url": "https://jarodjohnleonard.com/products/zane-flannel-in-brown-shadow-plaid"
+  },
+  "9166103281799": {
+   "available": true,
+   "title": "Demiurge Longsleeve Polo in Pure Cashmere",
+   "url": "https://jarodjohnleonard.com/products/demiurge-longsleeve-polo-in-pure-cashmere"
+  },
+  "9166106198151": {
+   "available": true,
+   "title": "Destroyed Cashmere Turtleneck",
+   "url": "https://jarodjohnleonard.com/products/destroyed-cashmere-turtleneck"
+  },
+  "9166122188935": {
+   "available": true,
+   "title": "Music Note Motif Belt in Snakeskin",
+   "url": "https://jarodjohnleonard.com/products/music-note-motif-belt-in-black-leather-copy"
+  },
+  "9166142734471": {
+   "available": true,
+   "title": "PANTHER T-SHIRT",
+   "url": "https://jarodjohnleonard.com/products/panther-t-shirt"
+  },
+  "9166152335495": {
+   "available": true,
+   "title": "GARDEN LONGSLEEVE T-SHIRT",
+   "url": "https://jarodjohnleonard.com/products/garden-longsleeve-t-shirt"
+  },
+  "9166175535239": {
+   "available": true,
+   "title": "PANTHER CREWNECK SWEATSHIRT",
+   "url": "https://jarodjohnleonard.com/products/panther-crewneck-sweatshirt"
+  },
+  "9166184382599": {
+   "available": true,
+   "title": "Zane Flannel in Red Check",
+   "url": "https://jarodjohnleonard.com/products/zane-flannel-in-red-check"
+  },
+  "9166202110087": {
+   "available": true,
+   "title": "Zane Flannel in Dark Grey Shadow Plaid",
+   "url": "https://jarodjohnleonard.com/products/zane-flannel-in-dark-grey-shadow-plaid"
+  },
+  "9166210695303": {
+   "available": true,
+   "title": "DRIVERS JACKET",
+   "url": "https://jarodjohnleonard.com/products/drivers-jacket"
+  },
+  "9166218920071": {
+   "available": true,
+   "title": "Music Note Motif Belt in Red Leather",
+   "url": "https://jarodjohnleonard.com/products/music-note-motif-belt-in-red-leather-copy"
+  },
+  "9166233600135": {
+   "available": true,
+   "title": "HAIRY LLAMA JACKET",
+   "url": "https://jarodjohnleonard.com/products/hairy-llama-jacket"
+  },
+  "9166300708999": {
+   "available": true,
+   "title": "WAXED TRUCKER JACKET",
+   "url": "https://jarodjohnleonard.com/products/hairy-llama-jacket-copy"
+  },
+  "9166321057927": {
+   "available": true,
+   "title": "Tiger Mohair Caridgan",
+   "url": "https://jarodjohnleonard.com/products/tiger-mohair-cardigan"
+  },
+  "9166324039815": {
+   "available": true,
+   "title": "Gothic Cross Cardigan",
+   "url": "https://jarodjohnleonard.com/products/gothic-cross-cardigan"
+  },
+  "9166344290439": {
+   "available": true,
+   "title": "Swedish Military Knit",
+   "url": "https://jarodjohnleonard.com/products/swedish-military-knit"
+  },
+  "9166356381831": {
+   "available": true,
+   "title": "Metallic Crocodile Cardholder",
+   "url": "https://jarodjohnleonard.com/products/metallic-crocodile-cardholder"
+  },
+  "9166368473223": {
+   "available": true,
+   "title": "BIG PAISLEY CASHMERE FRINGE SCARF",
+   "url": "https://jarodjohnleonard.com/products/big-paisley-cashmere-fringe-scarf"
+  },
+  "9166378696839": {
+   "available": true,
+   "title": "LAST LIVING ROCKSTAR T-SHIRT IN BLACK",
+   "url": "https://jarodjohnleonard.com/products/last-living-rockstar-t-shirt-in-black"
+  },
+  "9166380793991": {
+   "available": true,
+   "title": "LAST LIVING ROCKSTAR T-SHIRT IN WHITE",
+   "url": "https://jarodjohnleonard.com/products/last-living-rockstar-t-shirt-in-white"
+  },
+  "9166391345287": {
+   "available": true,
+   "title": "Primal Shirt in Silk Charmeuse",
+   "url": "https://jarodjohnleonard.com/products/primal-shirt-in-silk-charmeuse"
+  },
+  "9166392557703": {
+   "available": true,
+   "title": "Psychedelic Zebra Shirt in Silk Charmeuse",
+   "url": "https://jarodjohnleonard.com/products/psychedelic-zebra-shirt-in-silk-charmeuse"
+  },
+  "9166397997191": {
+   "available": true,
+   "title": "MOLESKIN BOMBER JACKET",
+   "url": "https://jarodjohnleonard.com/products/moleskin-bomber-jacket"
+  },
+  "9166417920135": {
+   "available": true,
+   "title": "Wine Red Shirt in Silk Charmeuse",
+   "url": "https://jarodjohnleonard.com/products/psychedelic-zebra-shirt-in-silk-charmeuse-copy"
+  },
+  "9166420672647": {
+   "available": true,
+   "title": "1974 Trousers in Cashmere Corduroy",
+   "url": "https://jarodjohnleonard.com/products/1974-trousers-in-cashmere-corduroy"
+  },
+  "9166437187719": {
+   "available": true,
+   "title": "CASHMERE CORDUROY TRUCKER JACKET",
+   "url": "https://jarodjohnleonard.com/products/cashmere-corduroy-trucker-jacket"
+  },
+  "9166538080391": {
+   "available": true,
+   "title": "Leopard Suede Trucker Jacket",
+   "url": "https://jarodjohnleonard.com/products/leopard-suede-trucker-jacket"
+  },
+  "9169910399111": {
+   "available": true,
+   "title": "Bruce Jeans in Black Corduroy",
+   "url": "https://jarodjohnleonard.com/products/bruce-jeans-in-black-corduroy"
+  },
+  "9169912758407": {
+   "available": true,
+   "title": "Bruce Jeans in Brown Corduroy",
+   "url": "https://jarodjohnleonard.com/products/bruce-jeans-in-brown-corduroy"
+  },
+  "9169915117703": {
+   "available": true,
+   "title": "Bruce Jeans in Wine Red Corduroy",
+   "url": "https://jarodjohnleonard.com/products/bruce-jeans-in-wine-red-corduroy"
+  },
+  "9169916756103": {
+   "available": true,
+   "title": "Bruce Jeans in Mandarin Orange Corduroy",
+   "url": "https://jarodjohnleonard.com/products/bruce-jeans-in-mandarin-orange-corduroy"
+  },
+  "9169944772743": {
+   "available": true,
+   "title": "Bleach Waxed Bruce Denim in Black",
+   "url": "https://jarodjohnleonard.com/products/bleach-waxed-bruce-denim-in-black"
+  },
+  "9170083381383": {
+   "available": true,
+   "title": "Bruce Jeans in Japanese Plonge Leather",
+   "url": "https://jarodjohnleonard.com/products/bruce-jeans-in-japanese-plonge-leather"
+  },
+  "9170248204423": {
+   "available": true,
+   "title": "Camel Hair Military Knit",
+   "url": "https://jarodjohnleonard.com/products/camel-hair-military-knit"
   }
  }
 }
