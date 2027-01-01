@@ -102,7 +102,7 @@
  },
  "locked::ANTI PROMO (Matty Boy)": false,
  "locked::Chrome Hearts": false,
- "locked::Jarod John Leonard": false,
+ "locked::Jarod John Leonard": true,
  "redirect::https://www.chromehearts.com/bags": "/",
  "redirect::https://www.chromehearts.com/denim": "/",
  "redirect::https://www.chromehearts.com/eyewear": "/",
